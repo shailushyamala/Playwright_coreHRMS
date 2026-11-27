@@ -1,0 +1,19 @@
+{
+  "name": "playwright_hmsproject_11am",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.62.0",
+    "@types/node": "^25.9.5",
+    "allure-cucumberjs": "^3.10.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "save-dev": "^0.0.1-security"
+  }
+}

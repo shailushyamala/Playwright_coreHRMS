@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": "../../Playwright_demo"
+		},
+		{
+			"path": "../../HMSProject"
+		},
+		{
+			"path": "../../HRMSproject"
+		},
+		{
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
